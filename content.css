@@ -1,0 +1,105 @@
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: sans-serif;
+  background: #f5f7fb;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+
+.box {
+  width: 100%;
+  max-width: 900px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.head {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.head h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  text-align: left; 
+}
+
+.card h3 {
+  margin-bottom: 5px;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+button {
+  width: 100%;               
+  padding: 10px;
+
+  background: #4a90e2;      
+  color: #fff;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #357abd;       
+}
+
+
+.area {
+  background: #f1f3f7;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #555;
+  min-height: 40px;
+}
+
+@media (max-width: 700px) {
+  .box {
+    grid-template-columns: 1fr;
+  }
+}
